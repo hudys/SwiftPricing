@@ -1,0 +1,12 @@
+.build/
+*.xcodeproj
+.swiftpm/
+
+# aiplatform runner runtime (opencode writes these under HOME=workspace)
+.cache/
+.config/
+.local/
+.npm/
+.scripts/
+.opencode.log
+.git-credentials
